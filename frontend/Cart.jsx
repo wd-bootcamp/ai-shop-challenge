@@ -6,6 +6,10 @@ export default function Cart({ onCartUpdate, addToast, onViewChange }) {
   const [loading, setLoading] = useState(true)
   const [name, setName]       = useState('')
   const [email, setEmail]     = useState('')
+  const [street, setStreet]   = useState('')
+  const [city, setCity]       = useState('')
+  const [zip, setZip]         = useState('')
+  const [country, setCountry] = useState('')
   const [placing, setPlacing] = useState(false)
 
   const loadCart = useCallback(async () => {
@@ -40,18 +44,33 @@ export default function Cart({ onCartUpdate, addToast, onViewChange }) {
       addToast('Name and email are required', 'error')
       return
     }
+    if (!street.trim() || !city.trim() || !zip.trim()) {
+      addToast('Please fill in your delivery address', 'error')
+      return
+    }
     setPlacing(true)
     try {
       const res = await fetch(`${API}/orders`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ customerName: name.trim(), customerEmail: email.trim() }),
+        body: JSON.stringify({
+          customerName: name.trim(),
+          customerEmail: email.trim(),
+          street: street.trim(),
+          city: city.trim(),
+          zip: zip.trim(),
+          country: country.trim(),
+        }),
       })
       if (res.ok) {
         const order = await res.json()
         addToast(`Order #${order.id} confirmed! Thanks, ${order.customerName}!`)
         setName('')
         setEmail('')
+        setStreet('')
+        setCity('')
+        setZip('')
+        setCountry('')
         loadCart()
         onCartUpdate()
         setTimeout(() => onViewChange('orders'), 1000)
@@ -139,6 +158,53 @@ export default function Cart({ onCartUpdate, addToast, onViewChange }) {
                   value={email}
                   onChange={e => setEmail(e.target.value)}
                   placeholder="jane@example.com"
+                  onFocus={e => (e.target.style.borderColor = 'rgba(245,158,11,0.45)')}
+                  onBlur={e  => (e.target.style.borderColor = 'rgba(255,255,255,0.1)')}
+                />
+              </Field>
+
+              <div style={s.sectionDivider} />
+
+              <Field label="Street Address">
+                <input
+                  style={s.input}
+                  value={street}
+                  onChange={e => setStreet(e.target.value)}
+                  placeholder="Musterstraße 42"
+                  onFocus={e => (e.target.style.borderColor = 'rgba(245,158,11,0.45)')}
+                  onBlur={e  => (e.target.style.borderColor = 'rgba(255,255,255,0.1)')}
+                />
+              </Field>
+
+              <div style={s.addressRow}>
+                <Field label="ZIP Code">
+                  <input
+                    style={s.input}
+                    value={zip}
+                    onChange={e => setZip(e.target.value)}
+                    placeholder="10115"
+                    onFocus={e => (e.target.style.borderColor = 'rgba(245,158,11,0.45)')}
+                    onBlur={e  => (e.target.style.borderColor = 'rgba(255,255,255,0.1)')}
+                  />
+                </Field>
+                <Field label="City">
+                  <input
+                    style={s.input}
+                    value={city}
+                    onChange={e => setCity(e.target.value)}
+                    placeholder="Berlin"
+                    onFocus={e => (e.target.style.borderColor = 'rgba(245,158,11,0.45)')}
+                    onBlur={e  => (e.target.style.borderColor = 'rgba(255,255,255,0.1)')}
+                  />
+                </Field>
+              </div>
+
+              <Field label="Country">
+                <input
+                  style={s.input}
+                  value={country}
+                  onChange={e => setCountry(e.target.value)}
+                  placeholder="Germany"
                   onFocus={e => (e.target.style.borderColor = 'rgba(245,158,11,0.45)')}
                   onBlur={e  => (e.target.style.borderColor = 'rgba(255,255,255,0.1)')}
                 />
@@ -346,6 +412,15 @@ const s = {
     fontSize: 14,
     outline: 'none',
     transition: 'border-color 0.15s',
+  },
+  sectionDivider: {
+    borderTop: '1px solid rgba(255,255,255,0.06)',
+    marginBottom: '1rem',
+  },
+  addressRow: {
+    display: 'grid',
+    gridTemplateColumns: '100px 1fr',
+    gap: '0.75rem',
   },
   emptyState: {
     textAlign: 'center',

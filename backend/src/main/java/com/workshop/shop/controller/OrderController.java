@@ -36,8 +36,12 @@ public class OrderController {
 
         String customerName = body.getOrDefault("customerName", "Guest");
         String customerEmail = body.getOrDefault("customerEmail", "guest@example.com");
+        String street = body.getOrDefault("street", "");
+        String city = body.getOrDefault("city", "");
+        String zip = body.getOrDefault("zip", "");
+        String country = body.getOrDefault("country", "");
 
-        Order order = orderService.createOrder(cart.getItems(), customerName, customerEmail);
+        Order order = orderService.createOrder(cart.getItems(), customerName, customerEmail, street, city, zip, country);
         cartService.clear();
         return ResponseEntity.ok(order);
     }

@@ -12,10 +12,15 @@ public class Order {
     private String status;
     private String customerName;
     private String customerEmail;
+    private String street;
+    private String city;
+    private String zip;
+    private String country;
 
     public Order() {}
 
-    public Order(Long id, List<CartItem> items, BigDecimal total, String customerName, String customerEmail) {
+    public Order(Long id, List<CartItem> items, BigDecimal total, String customerName, String customerEmail,
+                 String street, String city, String zip, String country) {
         this.id = id;
         this.items = items;
         this.total = total;
@@ -23,6 +28,10 @@ public class Order {
         this.status = "CONFIRMED";
         this.customerName = customerName;
         this.customerEmail = customerEmail;
+        this.street = street;
+        this.city = city;
+        this.zip = zip;
+        this.country = country;
     }
 
     public Long getId() { return id; }
@@ -39,4 +48,12 @@ public class Order {
     public void setCustomerName(String customerName) { this.customerName = customerName; }
     public String getCustomerEmail() { return customerEmail; }
     public void setCustomerEmail(String customerEmail) { this.customerEmail = customerEmail; }
+    public String getStreet() { return street; }
+    public void setStreet(String street) { this.street = street; }
+    public String getCity() { return city; }
+    public void setCity(String city) { this.city = city; }
+    public String getZip() { return zip; }
+    public void setZip(String zip) { this.zip = zip; }
+    public String getCountry() { return country; }
+    public void setCountry(String country) { this.country = country; }
 }
