@@ -1,0 +1,51 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: ◈
+        - generic [ref=e8]: TechShop
+        - generic [ref=e9]: Workshop Demo
+      - navigation [ref=e10]:
+        - button "▦ Products" [ref=e11] [cursor=pointer]:
+          - generic [ref=e12]: ▦
+          - text: Products
+        - button "◎ Cart 1" [active] [ref=e105] [cursor=pointer]:
+          - generic [ref=e14]: ◎
+          - text: Cart
+          - generic [ref=e106]: "1"
+        - button "◷ Orders" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: ◷
+          - text: Orders
+  - main [ref=e17]:
+    - generic [ref=e109]:
+      - generic [ref=e110]:
+        - heading "Shopping Cart" [level=1] [ref=e111]
+        - paragraph [ref=e112]: 1 item
+      - generic [ref=e113]:
+        - generic [ref=e114]:
+          - generic [ref=e116]:
+            - generic [ref=e117]: 💻
+            - generic [ref=e118]:
+              - generic [ref=e119]: MacBook Pro 16"
+              - generic [ref=e120]: €2499.00 × 1
+            - generic [ref=e121]: €2499.00
+            - button "×" [ref=e122] [cursor=pointer]
+          - button "Clear cart" [ref=e123] [cursor=pointer]
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - heading "Order Summary" [level=3] [ref=e126]
+            - generic [ref=e128]:
+              - generic [ref=e129]: 💻 MacBook Pro 16" ×1
+              - generic [ref=e130]: €2499.00
+            - generic [ref=e131]:
+              - generic [ref=e132]: Total
+              - generic [ref=e133]: €2499.00
+          - generic [ref=e134]:
+            - heading "Checkout" [level=3] [ref=e135]
+            - generic [ref=e136]:
+              - generic [ref=e137]: Full Name
+              - textbox "Jane Doe" [ref=e138]
+            - generic [ref=e139]:
+              - generic [ref=e140]: Email Address
+              - textbox "jane@example.com" [ref=e141]
+            - button "Place Order →" [ref=e142] [cursor=pointer]

@@ -1,0 +1,104 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: ◈
+        - generic [ref=e8]: TechShop
+        - generic [ref=e9]: Workshop Demo
+      - navigation [ref=e10]:
+        - button "▦ Products" [ref=e11] [cursor=pointer]:
+          - generic [ref=e12]: ▦
+          - text: Products
+        - button "◎ Cart" [ref=e13] [cursor=pointer]:
+          - generic [ref=e14]: ◎
+          - text: Cart
+        - button "◷ Orders" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: ◷
+          - text: Orders
+  - main [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e20]:
+        - heading "Products" [level=1] [ref=e21]
+        - paragraph [ref=e22]: 8 items
+      - generic [ref=e23]:
+        - button "All" [ref=e24] [cursor=pointer]
+        - button "Laptops" [ref=e25] [cursor=pointer]
+        - button "Phones" [ref=e26] [cursor=pointer]
+        - button "Audio" [ref=e27] [cursor=pointer]
+        - button "Tablets" [ref=e28] [cursor=pointer]
+        - button "Wearables" [ref=e29] [cursor=pointer]
+        - button "Accessories" [ref=e30] [cursor=pointer]
+        - button "Displays" [ref=e31] [cursor=pointer]
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e34]: 💻
+          - generic [ref=e35]: Laptops
+          - heading "MacBook Pro 16\"" [level=3] [ref=e36]
+          - paragraph [ref=e37]: Apple M3 Pro, 18GB RAM, 512GB SSD. Professional-grade performance for developers.
+          - generic [ref=e38]:
+            - generic [ref=e39]: €2499.00
+            - generic [ref=e40]: 5 left
+          - button "+ Add to Cart" [ref=e41] [cursor=pointer]
+        - generic [ref=e42]:
+          - generic [ref=e43]: 📱
+          - generic [ref=e44]: Phones
+          - heading "iPhone 15 Pro" [level=3] [ref=e45]
+          - paragraph [ref=e46]: Titanium design, A17 Pro chip, 48MP camera system, USB-C connectivity.
+          - generic [ref=e47]:
+            - generic [ref=e48]: €1199.00
+            - generic [ref=e49]: 12 left
+          - button "+ Add to Cart" [ref=e50] [cursor=pointer]
+        - generic [ref=e51]:
+          - generic [ref=e52]: 🎧
+          - generic [ref=e53]: Audio
+          - heading "AirPods Pro 2nd Gen" [level=3] [ref=e54]
+          - paragraph [ref=e55]: Active noise cancellation, Adaptive Audio, 30h battery with case.
+          - generic [ref=e56]:
+            - generic [ref=e57]: €249.00
+            - generic [ref=e58]: 30 left
+          - button "+ Add to Cart" [ref=e59] [cursor=pointer]
+        - generic [ref=e60]:
+          - generic [ref=e61]: 📟
+          - generic [ref=e62]: Tablets
+          - heading "iPad Air M2" [level=3] [ref=e63]
+          - paragraph [ref=e64]: 11-inch Liquid Retina display, M2 chip, Apple Pencil compatible.
+          - generic [ref=e65]:
+            - generic [ref=e66]: €749.00
+            - generic [ref=e67]: 8 left
+          - button "+ Add to Cart" [ref=e68] [cursor=pointer]
+        - generic [ref=e69]:
+          - generic [ref=e70]: ⌚
+          - generic [ref=e71]: Wearables
+          - heading "Apple Watch Series 9" [level=3] [ref=e72]
+          - paragraph [ref=e73]: Advanced health sensors, crash detection, always-on Retina display.
+          - generic [ref=e74]:
+            - generic [ref=e75]: €399.00
+            - generic [ref=e76]: 15 left
+          - button "+ Add to Cart" [ref=e77] [cursor=pointer]
+        - generic [ref=e78]:
+          - generic [ref=e79]: ⌨️
+          - generic [ref=e80]: Accessories
+          - heading "Magic Keyboard" [level=3] [ref=e81]
+          - paragraph [ref=e82]: Wireless, rechargeable, Touch ID, numeric keypad. Connects via USB-C or Bluetooth.
+          - generic [ref=e83]:
+            - generic [ref=e84]: €129.00
+            - generic [ref=e85]: 20 left
+          - button "+ Add to Cart" [ref=e86] [cursor=pointer]
+        - generic [ref=e87]:
+          - generic [ref=e88]: 🖥️
+          - generic [ref=e89]: Displays
+          - heading "Studio Display" [level=3] [ref=e90]
+          - paragraph [ref=e91]: 27-inch 5K Retina display, 12MP Ultra Wide camera, six-speaker sound system.
+          - generic [ref=e92]:
+            - generic [ref=e93]: €1599.00
+            - generic [ref=e94]: 4 left
+          - button "+ Add to Cart" [ref=e95] [cursor=pointer]
+        - generic [ref=e96]:
+          - generic [ref=e97]: 🔋
+          - generic [ref=e98]: Accessories
+          - heading "MagSafe Charger" [level=3] [ref=e99]
+          - paragraph [ref=e100]: 15W fast wireless charging for iPhone 12 and later. 1m braided cable.
+          - generic [ref=e101]:
+            - generic [ref=e102]: €39.00
+            - generic [ref=e103]: 50 left
+          - button "+ Add to Cart" [ref=e104] [cursor=pointer]

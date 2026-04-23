@@ -1,0 +1,48 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: ◈
+        - generic [ref=e8]: TechShop
+        - generic [ref=e9]: Workshop Demo
+      - navigation [ref=e10]:
+        - button "▦ Products" [ref=e11] [cursor=pointer]:
+          - generic [ref=e12]: ▦
+          - text: Products
+        - button "◎ Cart" [ref=e143] [cursor=pointer]:
+          - generic [ref=e14]: ◎
+          - text: Cart
+        - button "◷ Orders" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: ◷
+          - text: Orders
+  - main [ref=e17]:
+    - generic [ref=e144]:
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - heading "Order History" [level=1] [ref=e147]
+          - paragraph [ref=e148]: 2 orders
+        - button "↺ Refresh" [ref=e149] [cursor=pointer]
+      - generic [ref=e150]:
+        - generic [ref=e152] [cursor=pointer]:
+          - generic [ref=e153]:
+            - generic [ref=e154]: "#2"
+            - generic [ref=e155]:
+              - generic [ref=e156]: John Doe
+              - generic [ref=e157]: john@example.com
+          - generic [ref=e158]:
+            - generic [ref=e159]: CONFIRMED
+            - generic [ref=e160]: €2499.00
+            - generic [ref=e161]: ›
+        - generic [ref=e163] [cursor=pointer]:
+          - generic [ref=e164]:
+            - generic [ref=e165]: "#1"
+            - generic [ref=e166]:
+              - generic [ref=e167]: Florian
+              - generic [ref=e168]: florian.weber@neuefische.de
+          - generic [ref=e169]:
+            - generic [ref=e170]: CONFIRMED
+            - generic [ref=e171]: €2499.00
+            - generic [ref=e172]: ›
+  - generic [ref=e173]:
+    - generic [ref=e174]: ✓
+    - text: "Order #2 confirmed! Thanks, John Doe!"
